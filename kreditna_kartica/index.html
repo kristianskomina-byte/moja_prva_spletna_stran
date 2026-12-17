@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS Card – Kreditna kartica nove generacije</title>
+    <!-- Povezava do zunanje datoteke CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Zgornja navigacijska vrstica -->
+    <div id="navigacija">
+        <div class="vsebnik nav-notranjost">
+            <a href="#uvod" class="logotip">NEXUS<span>CARD</span></a>
+            <div class="nav-povezave">
+                <a href="#predstavitev">O kartici</a>
+                <a href="#prednosti">Varnost</a>
+                <a href="#primerjava">Paketi</a>
+                <a href="#postopek" class="nav-gumb">Pridobi kartico</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Glavni uvodni del (Hero sekcija) -->
+    <div id="uvod">
+        <div class="vsebnik hero-mreza">
+
+            <!-- Leva stran: naslov in opis -->
+            <div class="hero-besedilo">
+                <span class="znacka">BREZGOTOVINSKA PRIHODNOST</span>
+                <h1>Kreditna kartica brez meja.</h1>
+                <p class="hero-opis">
+                    <strong>Kreditna kartica</strong> vam omogoča takojšnje nakupe doma, v tujini in na spletu na <em>odloženo plačilo</em>. Popoln nadzor nad porabo, vrhunska zaščita in prestiž v eni kartici.
+                </p>
+
+                <div class="hero-gumbi">
+                    <a href="#primerjava" class="gumb-glavni">Primerjaj pakete</a>
+                    <a href="#predstavitev" class="gumb-sekundarni">Kako deluje?</a>
+                </div>
+
+                <!-- Hitri statistični podatki -->
+                <div class="statistika-vrstica">
+                    <div class="stat-element">
+                        <strong>0 %</strong>
+                        <span>obresti do 45 dni</span>
+                    </div>
+                    <div class="stat-element">
+                        <strong>180+</strong>
+                        <span>držav po svetu</span>
+                    </div>
+                    <div class="stat-element">
+                        <strong>24/7</strong>
+                        <span>zaščita pred zlorabo</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desna stran: vizualni prikaz kreditne kartice v CSS -->
+            <div class="hero-kartica-okvir">
+                <div id="kartica-vizual">
+                    <div class="kartica-vrh">
+                        <span class="kartica-znamka">NEXUS METAL</span>
+                        <span class="brezsticno">)))</span>
+                    </div>
+
+                    <!-- Kovinski EMV čip narejen s CSS -->
+                    <div class="emv-cip">
+                        <div class="cip-linija"></div>
+                    </div>
+
+                    <p class="kartica-stevilka">4921 &nbsp; 8402 &nbsp; 3910 &nbsp; 7742</p>
+
+                    <div class="kartica-dno">
+                        <div>
+                            <span class="kartica-oznaka">IMETNIK KARTICE</span>
+                            <p class="kartica-vrednost">LUKA KOVAČ</p>
+                        </div>
+                        <div>
+                            <span class="kartica-oznaka">VELJA DO</span>
+                            <p class="kartica-vrednost">09/30</p>
+                        </div>
+                        <div class="kartica-krogi">
+                            <span class="krog-rdec"></span>
+                            <span class="krog-rumen"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 1. razdelek: Kaj je kreditna kartica -->
+    <div id="predstavitev" class="sekcija">
+        <div class="vsebnik">
+            <div class="razdelek-glava">
+                <span class="nadnaslov">OSNOVE PLAČEVANJA</span>
+                <h2>Kaj je kreditna kartica in kako deluje?</h2>
+            </div>
+
+            <div class="dva-stolpca">
+                <div class="steklena-plosca">
+                    <h3>Odloženo plačilo in mesečni limit</h3>
+                    <p>
+                        Za razliko od navadne debetne kartice, pri kateri se denar takoj odšteje z vašega osebnega računa, <strong>kreditna kartica</strong> deluje na principu kratkoročnega posojila. Vsi nakupi v tekočem mesecu se seštejejo in se poravnajo enkrat mesečno na dogovorjeni obračunski dan.
+                    </p>
+                    <p>
+                        Banka vam na podlagi rednih prihodkov določi <strong>mesečni limit</strong>, ki predstavlja zgornjo mejo porabe. Takšen način plačevanja je izjemno praktičen pri <em>spletnih nakupih, rezervaciji hotelov, najemu vozil</em> ter na potovanjih v tujini.
+                    </p>
+                </div>
+
+                <div class="slika-okvir">
+                    <img src="slike/kartica.jpeg" alt="Sodobna kreditna kartica z varnostnim čipom" class="slika">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. razdelek: Prednosti in varnost (Bento mreža + seznam) -->
+    <div id="prednosti" class="sekcija">
+        <div class="vsebnik">
+            <div class="razdelek-glava">
+                <span class="nadnaslov">ZAŠČITA IN UDOBJE</span>
+                <h2>Zlata pravila varne uporabe</h2>
+            </div>
+
+            <!-- Bento kartice -->
+            <div class="bento-mreza">
+                <div class="bento-kartica">
+                    <h3>3D Secure zaščita</h3>
+                    <p>Vsak spletni nakup dodatno potrdite s prstnim odtisom ali prepoznavo obraza v mobilni banki.</p>
+                </div>
+                <div class="bento-kartica">
+                    <h3>Takojšnja blokada</h3>
+                    <p>Če kartico založite, jo v <em>eni sekundi</em> zamrznete v aplikaciji in jo kasneje spet odklenete.</p>
+                </div>
+                <div class="bento-kartica">
+                    <h3>Plačilo na obroke</h3>
+                    <p>Večje nakupe lahko razdelite na 2 do 24 mesečnih obrokov brez zapletene papirologije.</p>
+                </div>
+            </div>
+
+            <!-- Podroben neurejen seznam pravil -->
+            <div class="steklena-plosca seznam-blok">
+                <h3>5 ključnih nasvetov za vsakega uporabnika:</h3>
+                <ul>
+                    <li><strong>Skrivnost kode PIN:</strong> Osebne številke nikoli ne zapisujte na kartico in je ne shranjujte v telefon.</li>
+                    <li><strong>Preverjene spletne trgovine:</strong> Kartico vnašajte le na straneh z varno povezavo (<em>https://</em>).</li>
+                    <li><strong>Reden pregled izpiskov:</strong> V mobilni aplikaciji sproti spremljajte obvestila o opravljenih transakcijah.</li>
+                    <li><strong>Pravočasno poravnavanje dolga:</strong> Če celoten znesek poravnate do roka, se v celoti izognete zamudnim obrestim.</li>
+                    <li><strong>Previdnost pri dvigih na bankomatu:</strong> Dvig gotovine s kreditno kartico običajno prinaša višjo provizijo kot plačilo na POS terminalu.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. razdelek: Primerjava paketov (Tabela) -->
+    <div id="primerjava" class="sekcija">
+        <div class="vsebnik">
+            <div class="razdelek-glava">
+                <span class="nadnaslov">IZBERITE SVOJ NIVO</span>
+                <h2>Primerjava vrst kreditnih kartic</h2>
+            </div>
+
+            <div class="tabela-okvir">
+                <table>
+                    <tr>
+                        <th>Paket kartice</th>
+                        <th>Mesečni limit</th>
+                        <th>Letna članarina</th>
+                        <th>Vključene ugodnosti</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Standard</strong></td>
+                        <td>500 € – 2.000 €</td>
+                        <td>24 € / leto</td>
+                        <td>Odloženo plačilo, brezstično plačevanje, osnovno zavarovanje nakupov</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Gold</strong></td>
+                        <td>2.000 € – 8.000 €</td>
+                        <td>65 € / leto</td>
+                        <td>Turistično zavarovanje v tujini, plačilo na do 12 obrokov</td>
+                    </tr>
+                    <tr class="izpostavljena-vrstica">
+                        <td><strong>Platinum Metal</strong></td>
+                        <td>5.000 € – 20.000 €</td>
+                        <td>120 € / leto</td>
+                        <td>Kovinska kartica, 1 % vračilo denarja (cashback), vstop v letališke salone</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Predplačniška</strong></td>
+                        <td>Po lastnem pologu</td>
+                        <td>10 € / leto</td>
+                        <td>Brez možnosti zadolževanja – porabite le toliko, kolikor naložite</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. razdelek: Postopek pridobitve + uporabne povezave -->
+    <div id="postopek" class="sekcija">
+        <div class="vsebnik">
+            <div class="razdelek-glava">
+                <span class="nadnaslov">HITRO IN PREPROSTO</span>
+                <h2>Kako pridobiti svojo kartico v 4 korakih?</h2>
+            </div>
+
+            <div class="dva-stolpca">
+                <div class="slika-okvir">
+                    <img src="slike/posterminal.jpeg" alt="Brezstično plačevanje s kreditno kartico na POS terminalu" class="slika">
+                </div>
+
+                <div class="steklena-plosca">
+                    <!-- Urejen seznam -->
+                    <ol>
+                        <li><strong>Izbira paketa:</strong> Odločite se za vrsto kartice glede na vaše mesečne potrebe in višino želenega limita.</li>
+                        <li><strong>Oddaja spletne vloge:</strong> Vlogo izpolnite v mobilni banki ali obiščete najbližjo bančno poslovalnico.</li>
+                        <li><strong>Ocena kreditne sposobnosti:</strong> Banka preveri vaše redne mesečne prilive in odobri ustrezen limit.</li>
+                        <li><strong>Aktivacija kartice:</strong> Kartico prejmete po pošti in jo z enim klikom aktivirate v aplikaciji.</li>
+                    </ol>
+
+                    <p class="povezave-besedilo">
+                        Več uradnih informacij o varnosti plačilnih sistemov in pravicah potrošnikov najdete na portalih
+                        <a href="https://www.bsi.si/" target="_blank">Banka Slovenije</a> in
+                        <a href="https://www.zps.si/" target="_blank">Zveza potrošnikov Slovenije</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- Noga spletne strani -->
+    <div id="noga">
+        <div class="vsebnik">
+            <p>Projektna naloga pri informatiki &bull; Tema: <strong>Kreditna kartica</strong></p>
+        </div>
+    </div>
+
+</body>
+</html>

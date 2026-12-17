@@ -1,0 +1,505 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #07090e;
+    color: #e2e8f0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Osrednji vsebnik strani (selektor razreda) */
+.vsebnik {
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+/* Zgornja navigacijska vrstica (selektor ID) */
+#navigacija {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba(7, 9, 14, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #1e293b;
+    padding: 16px 0;
+}
+
+.nav-notranjost {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logotip {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+.logotip span {
+    color: #00f5d4;
+}
+
+.nav-povezave a {
+    color: #cbd5e1;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 24px;
+    transition: color 0.25s ease;
+}
+
+.nav-povezave a:hover {
+    color: #00f5d4;
+}
+
+.nav-povezave .nav-gumb {
+    background-color: #00f5d4;
+    color: #07090e;
+    font-weight: bold;
+    padding: 8px 18px;
+    border-radius: 999px;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-povezave .nav-gumb:hover {
+    background-color: #ffffff;
+    color: #07090e;
+}
+
+/* Hero sekcija z gradientnim ozadjem (selektor ID + background-image) */
+#uvod {
+    background-image: radial-gradient(circle at 80% 20%, rgba(0, 245, 212, 0.14), transparent 45%),
+                      radial-gradient(circle at 15% 80%, rgba(59, 130, 246, 0.14), transparent 45%);
+    padding: 75px 0 65px 0;
+    border-bottom: 1px solid #1e293b;
+}
+
+.hero-mreza {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-besedilo {
+    width: 55%;
+}
+
+.znacka {
+    display: inline-block;
+    background-color: rgba(0, 245, 212, 0.12);
+    color: #00f5d4;
+    border: 1px solid rgba(0, 245, 212, 0.35);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+}
+
+/* Glavni naslov H1 (selektor elementa) */
+h1 {
+    color: #ffffff;
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.15;
+    text-align: left;
+    margin: 0 0 18px 0;
+}
+
+.hero-opis {
+    color: #94a3b8;
+    font-size: 18px;
+    margin: 0 0 28px 0;
+}
+
+.hero-gumbi {
+    margin-bottom: 36px;
+}
+
+.gumb-glavni {
+    display: inline-block;
+    background-color: #00f5d4;
+    color: #07090e;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 13px 26px;
+    border-radius: 10px;
+    margin-right: 12px;
+    box-shadow: 0 0 25px rgba(0, 245, 212, 0.35);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gumb-glavni:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 35px rgba(0, 245, 212, 0.6);
+}
+
+.gumb-sekundarni {
+    display: inline-block;
+    background-color: #111827;
+    color: #ffffff;
+    border: 1px solid #334155;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 13px 26px;
+    border-radius: 10px;
+    transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.gumb-sekundarni:hover {
+    border-color: #00f5d4;
+    background-color: #1e293b;
+}
+
+.statistika-vrstica {
+    display: flex;
+    gap: 32px;
+    border-top: 1px solid #1e293b;
+    padding-top: 22px;
+}
+
+.stat-element strong {
+    display: block;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.stat-element span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* 3D kovinska kreditna kartica v CSS (selektor ID) */
+.hero-kartica-okvir {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+}
+
+#kartica-vizual {
+    width: 380px;
+    max-width: 100%;
+    background-image: linear-gradient(135deg, #1e293b 0%, #0f172a 55%, #020617 100%);
+    border: 1px solid rgba(0, 245, 212, 0.45);
+    border-radius: 20px;
+    padding: 26px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 245, 212, 0.18);
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+#kartica-vizual:hover {
+    transform: translateY(-8px) rotate(-1.5deg);
+    border-color: #00f5d4;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8), 0 0 45px rgba(0, 245, 212, 0.35);
+}
+
+.kartica-vrh {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.kartica-znamka {
+    color: #00f5d4;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.brezsticno {
+    color: #94a3b8;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* EMV zlati čip */
+.emv-cip {
+    width: 48px;
+    height: 36px;
+    background-image: linear-gradient(135deg, #fcd34d, #d97706);
+    border-radius: 7px;
+    margin-bottom: 24px;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.cip-linija {
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(120, 53, 15, 0.5);
+    border-radius: 3px;
+}
+
+.kartica-stevilka {
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 0 0 24px 0;
+}
+
+.kartica-dno {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.kartica-oznaka {
+    display: block;
+    color: #64748b;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.kartica-vrednost {
+    color: #e2e8f0;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 2px 0 0 0;
+}
+
+.kartica-krogi {
+    display: flex;
+}
+
+.krog-rdec {
+    width: 26px;
+    height: 26px;
+    background-color: rgba(239, 68, 68, 0.85);
+    border-radius: 50%;
+}
+
+.krog-rumen {
+    width: 26px;
+    height: 26px;
+    background-color: rgba(245, 158, 11, 0.85);
+    border-radius: 50%;
+    margin-left: -10px;
+}
+
+/* Splošne sekcije in naslovi (selektorji elementov in razredov) */
+.sekcija {
+    padding: 65px 0;
+}
+
+.razdelek-glava {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.nadnaslov {
+    color: #00f5d4;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin: 8px 0 0 0;
+}
+
+h3 {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 12px 0;
+}
+
+p {
+    margin: 0 0 14px 0;
+}
+
+/* Dva stolpca in steklene plošče */
+.dva-stolpca {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.steklena-plosca {
+    flex: 1;
+    background-color: #111827;
+    border: 1px solid #1e293b;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.slika-okvir {
+    flex: 1;
+    text-align: center;
+}
+
+.slika {
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.slika:hover {
+    transform: scale(1.02);
+    border-color: #00f5d4;
+}
+
+/* Bento mreža 3 kartic */
+.bento-mreza {
+    display: flex;
+    gap: 22px;
+    margin-bottom: 24px;
+}
+
+.bento-kartica {
+    flex: 1;
+    background-image: linear-gradient(180deg, #131c2e 0%, #0d1320 100%);
+    border: 1px solid #1e293b;
+    border-radius: 16px;
+    padding: 26px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.bento-kartica:hover {
+    transform: translateY(-5px);
+    border-color: #00f5d4;
+}
+
+.bento-kartica h3 {
+    color: #00f5d4;
+}
+
+.bento-kartica p {
+    color: #94a3b8;
+    margin: 0;
+}
+
+/* Seznami */
+ul, ol {
+    margin: 12px 0 0 0;
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 10px;
+    color: #cbd5e1;
+}
+
+/* Tabela primerjave paketov */
+.tabela-okvir {
+    background-color: #111827;
+    border: 1px solid #1e293b;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid #1e293b;
+}
+
+th {
+    background-color: #00f5d4;
+    color: #07090e;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+tr {
+    transition: background-color 0.2s ease;
+}
+
+tr:hover {
+    background-color: #1e293b;
+}
+
+.izpostavljena-vrstica {
+    background-color: rgba(0, 245, 212, 0.06);
+}
+
+/* Povezave v besedilu */
+.povezave-besedilo {
+    margin-top: 20px;
+    margin-bottom: 0;
+    padding-top: 16px;
+    border-top: 1px solid #1e293b;
+}
+
+a {
+    color: #00f5d4;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Vodoravna črta (selektor elementa) */
+hr {
+    border: 0;
+    border-top: 1px solid #1e293b;
+    margin: 0;
+}
+
+/* Noga strani (selektor ID) */
+#noga {
+    background-color: #05070b;
+    padding: 28px 0;
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+}
+
+#noga p {
+    margin: 0;
+    text-align: center;
+}
+
+/* Prilagodljivost za manjše zaslone */
+@media (max-width: 820px) {
+    .hero-mreza, .dva-stolpca, .bento-mreza {
+        flex-direction: column;
+    }
+
+    .hero-besedilo, .hero-kartica-okvir {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .nav-povezave a {
+        margin-left: 12px;
+        font-size: 13px;
+    }
+}
